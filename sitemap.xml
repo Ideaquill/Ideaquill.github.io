@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <url>
+    <loc>https://github.com/mydocumentation/webroot-purchased-already</loc>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://github.com/mydocumentation/webroot-purchased-already/releases/tag/knowledgebase</loc>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://github.com/mydocumentation/webroot-purchased-already/releases/tag/my-already-paid</loc>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://github.com/mydocumentation/webroot-purchased-already/releases/tag/download-already-purchased-install</loc>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://github.com/mydocumentation/webroot-purchased-already/releases/tag/best-buy-download</loc>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://github.com/mydocumentation/webroot-purchased-already/releases/tag/secureanywhere-download-version</loc>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://github.com/mydocumentation/webroot-purchased-already/releases/tag/geek-squad-download</loc>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://github.com/mydocumentation/webroot-purchased-already/releases/tag/safe-download-install</loc>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+</urlset>
