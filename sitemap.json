@@ -1,0 +1,54 @@
+{
+  "name": "Webroot Purchased Already - Knowledge Directory",
+  "url_count": 8,
+  "urls": [
+    {
+      "loc": "https://github.com/mydocumentation/webroot-purchased-already",
+      "title": "Webroot Purchased Already - Main Repository",
+      "changefreq": "daily",
+      "priority": 1.0
+    },
+    {
+      "loc": "https://github.com/mydocumentation/webroot-purchased-already/releases/tag/knowledgebase",
+      "title": "Webroot Knowledge Base and Help Articles",
+      "changefreq": "daily",
+      "priority": 1.0
+    },
+    {
+      "loc": "https://github.com/mydocumentation/webroot-purchased-already/releases/tag/my-already-paid",
+      "title": "Webroot Already Purchased - Help for Existing Customers",
+      "changefreq": "daily",
+      "priority": 1.0
+    },
+    {
+      "loc": "https://github.com/mydocumentation/webroot-purchased-already/releases/tag/download-already-purchased-install",
+      "title": "Download and Install Webroot Already Purchased",
+      "changefreq": "daily",
+      "priority": 1.0
+    },
+    {
+      "loc": "https://github.com/mydocumentation/webroot-purchased-already/releases/tag/best-buy-download",
+      "title": "Webroot Best Buy Download Information",
+      "changefreq": "daily",
+      "priority": 1.0
+    },
+    {
+      "loc": "https://github.com/mydocumentation/webroot-purchased-already/releases/tag/secureanywhere-download-version",
+      "title": "Webroot SecureAnywhere Download and Version Information",
+      "changefreq": "daily",
+      "priority": 1.0
+    },
+    {
+      "loc": "https://github.com/mydocumentation/webroot-purchased-already/releases/tag/geek-squad-download",
+      "title": "Webroot Geek Squad Download Information",
+      "changefreq": "daily",
+      "priority": 1.0
+    },
+    {
+      "loc": "https://github.com/mydocumentation/webroot-purchased-already/releases/tag/safe-download-install",
+      "title": "Webroot Safe Download and Installation Guide",
+      "changefreq": "daily",
+      "priority": 1.0
+    }
+  ]
+}
