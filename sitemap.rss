@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Webroot Purchased Already - Knowledge Directory</title>
+    <link>https://github.com/mydocumentation/webroot-purchased-already</link>
+    <description>Webroot purchased already, download, installation and product information resources.</description>
+    <language>en-us>
+
+    <item>
+      <title>Webroot Purchased Already - Main Repository</title>
+      <link>https://github.com/mydocumentation/webroot-purchased-already</link>
+      <guid isPermaLink="true">https://github.com/mydocumentation/webroot-purchased-already</guid>
+      <description>Main Webroot knowledge directory repository.</description>
+    </item>
+
+    <item>
+      <title>Webroot Knowledge Base and Help Articles</title>
+      <link>https://github.com/mydocumentation/webroot-purchased-already/releases/tag/knowledgebase</link>
+      <guid isPermaLink="true">https://github.com/mydocumentation/webroot-purchased-already/releases/tag/knowledgebase</guid>
+      <description>Browse Webroot knowledge base and help resources.</description>
+    </item>
+
+    <item>
+      <title>Webroot Already Purchased - Help for Existing Customers</title>
+      <link>https://github.com/mydocumentation/webroot-purchased-already/releases/tag/my-already-paid</link>
+      <guid isPermaLink="true">https://github.com/mydocumentation/webroot-purchased-already/releases/tag/my-already-paid</guid>
+      <description>Information for existing Webroot purchasers.</description>
+    </item>
+
+    <item>
+      <title>Download and Install Webroot Already Purchased</title>
+      <link>https://github.com/mydocumentation/webroot-purchased-already/releases/tag/download-already-purchased-install</link>
+      <guid isPermaLink="true">https://github.com/mydocumentation/webroot-purchased-already/releases/tag/download-already-purchased-install</guid>
+      <description>Webroot download and installation information.</description>
+    </item>
+
+    <item>
+      <title>Webroot Best Buy Download Information</title>
+      <link>https://github.com/mydocumentation/webroot-purchased-already/releases/tag/best-buy-download</link>
+      <guid isPermaLink="true">https://github.com/mydocumentation/webroot-purchased-already/releases/tag/best-buy-download</guid>
+      <description>Webroot download information associated with Best Buy purchases.</description>
+    </item>
+
+    <item>
+      <title>Webroot SecureAnywhere Download and Version Information</title>
+      <link>https://github.com/mydocumentation/webroot-purchased-already/releases/tag/secureanywhere-download-version</link>
+      <guid isPermaLink="true">https://github.com/mydocumentation/webroot-purchased-already/releases/tag/secureanywhere-download-version</guid>
+      <description>SecureAnywhere download and version information.</description>
+    </item>
+
+    <item>
+      <title>Webroot Geek Squad Download Information</title>
+      <link>https://github.com/mydocumentation/webroot-purchased-already/releases/tag/geek-squad-download</link>
+      <guid isPermaLink="true">https://github.com/mydocumentation/webroot-purchased-already/releases/tag/geek-squad-download</guid>
+      <description>Webroot download information associated with Geek Squad purchases.</description>
+    </item>
+
+    <item>
+      <title>Webroot Safe Download and Installation Guide</title>
+      <link>https://github.com/mydocumentation/webroot-purchased-already/releases/tag/safe-download-install</link>
+      <guid isPermaLink="true">https://github.com/mydocumentation/webroot-purchased-already/releases/tag/safe-download-install</guid>
+      <description>Information about Webroot downloads and installation.</description>
+    </item>
+
+    </channel>
+</rss>
