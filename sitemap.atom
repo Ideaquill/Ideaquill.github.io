@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+
+  <title>Webroot Purchased Already - Knowledge Directory</title>
+  <id>https://github.com/mydocumentation/webroot-purchased-already</id>
+  <updated>2026-12-18T00:00:00Z</updated>
+  <link rel="self" href="https://github.com/mydocumentation/webroot-purchased-already"/>
+  <link rel="alternate" href="https://github.com/mydocumentation/webroot-purchased-already"/>
+  <subtitle>Webroot purchased already, download and installation information.</subtitle>
+
+  <entry>
+    <title>Webroot Purchased Already - Main Repository</title>
+    <id>https://github.com/mydocumentation/webroot-purchased-already</id>
+    <link href="https://github.com/mydocumentation/webroot-purchased-already"/>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary>Main Webroot knowledge directory repository.</summary>
+  </entry>
+
+  <entry>
+    <title>Webroot Knowledge Base and Help Articles</title>
+    <id>https://github.com/mydocumentation/webroot-purchased-already/releases/tag/knowledgebase</id>
+    <link href="https://github.com/mydocumentation/webroot-purchased-already/releases/tag/knowledgebase"/>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary>Browse Webroot knowledge base and help resources.</summary>
+  </entry>
+
+  <entry>
+    <title>Webroot Already Purchased - Help for Existing Customers</title>
+    <id>https://github.com/mydocumentation/webroot-purchased-already/releases/tag/my-already-paid</id>
+    <link href="https://github.com/mydocumentation/webroot-purchased-already/releases/tag/my-already-paid"/>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary>Information for existing Webroot purchasers.</summary>
+  </entry>
+
+  <entry>
+    <title>Download and Install Webroot Already Purchased</title>
+    <id>https://github.com/mydocumentation/webroot-purchased-already/releases/tag/download-already-purchased-install</id>
+    <link href="https://github.com/mydocumentation/webroot-purchased-already/releases/tag/download-already-purchased-install"/>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary>Webroot download and installation information.</summary>
+  </entry>
+
+  <entry>
+    <title>Webroot Best Buy Download Information</title>
+    <id>https://github.com/mydocumentation/webroot-purchased-already/releases/tag/best-buy-download</id>
+    <link href="https://github.com/mydocumentation/webroot-purchased-already/releases/tag/best-buy-download"/>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary>Webroot download information associated with Best Buy purchases.</summary>
+  </entry>
+
+  <entry>
+    <title>Webroot SecureAnywhere Download and Version Information</title>
+    <id>https://github.com/mydocumentation/webroot-purchased-already/releases/tag/secureanywhere-download-version</id>
+    <link href="https://github.com/mydocumentation/webroot-purchased-already/releases/tag/secureanywhere-download-version"/>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary>SecureAnywhere download and version information.</summary>
+  </entry>
+
+  <entry>
+    <title>Webroot Geek Squad Download Information</title>
+    <id>https://github.com/mydocumentation/webroot-purchased-already/releases/tag/geek-squad-download</id>
+    <link href="https://github.com/mydocumentation/webroot-purchased-already/releases/tag/geek-squad-download"/>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary>Webroot download information associated with Geek Squad purchases.</summary>
+  </entry>
+
+  <entry>
+    <title>Webroot Safe Download and Installation Guide</title>
+    <id>https://github.com/mydocumentation/webroot-purchased-already/releases/tag/safe-download-install</id>
+    <link href="https://github.com/mydocumentation/webroot-purchased-already/releases/tag/safe-download-install"/>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary>Information about Webroot downloads and installation.</summary>
+  </entry>
+
+</feed>
